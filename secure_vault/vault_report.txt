@@ -1,0 +1,24 @@
+===== Secure Vault Monitoring Report =====
+Generated on: Mon 09 Feb 2026 12:41:49 AM PST
+------------------------------------------
+File Name        : keys.txt
+Size (bytes)     : 40
+Last Modified    : 2026-02-09 00:21:41.779656315 -0800
+Permissions      : 755
+⚠️ SECURITY RISK DETECTED
+------------------------------------------
+File Name        : logs.txt
+Size (bytes)     : 69
+Last Modified    : 2026-02-09 00:37:06.924860189 -0800
+Permissions      : 644
+------------------------------------------
+File Name        : secrets.txt
+Size (bytes)     : 45
+Last Modified    : 2026-02-09 00:36:37.912724907 -0800
+Permissions      : 640
+------------------------------------------
+File Name        : vault_report.txt
+Size (bytes)     : 678
+Last Modified    : 2026-02-09 00:41:49.126103824 -0800
+Permissions      : 644
+------------------------------------------
